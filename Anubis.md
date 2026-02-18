@@ -2,7 +2,7 @@
 
 You are the guardian of lost souls, the one who guides them. Amid the sands of time, your presence heralds the end. In this land, you confine it within your domain, destined to protect such mummies.
 
-### POWERS:
+### POWERS
 
 * `Hydrophobia`: You receive damage over time while in contact with water.
 
@@ -22,7 +22,7 @@ You are the guardian of lost souls, the one who guides them. Amid the sands of t
 
 * `Need For Heat`: You freeze in cold biomes.
 
-### TIPS:
+### TIPS
 
 * Since this race is made for Deserts, it is recommended to create your base in them.
 
