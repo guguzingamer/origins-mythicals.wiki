@@ -17,11 +17,11 @@ _Total of: 9_
 
 * `Pyrophobia`: You take twice as much damage from fire.
 
-* `Natural Habitat`: You can walk through logs and leaves when on forest or snowy biomes, and also see preys while sneaking in 48 blocks, but when outside these biomes, you get hunger.
+* `Natural Habitat`: You can walk through logs and leaves when on forest or snowy biomes, and also see preys while sneaking in 48 blocks. But when outside these biomes, you get hunger.
 
 * `Second Chance`: Unfortunately, you do not have enough power to be immortal like the legends, but you do have enough to get a second chance. The bar rises in forests and snowy biomes.
 
-* `Starving Wrath`: You are able to do 2 extra damage those who have hunger. Also, when on 4 hearts or less, you apply hunger with your attacks.
+* `Starving Wrath`: You are able to deal 2 extra damage for those who have the hunger status effect. Also, when on 4 hearts or less, you apply hunger with your attacks.
 
 ### Tips
 
