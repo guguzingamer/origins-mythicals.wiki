@@ -24,9 +24,9 @@ An ancient machine forged by a long-extinct civilization, destined to fulfill a 
 
 * `Powerful Fists`: Your bare hands deal incredible damage at the cost of being slow.
 
-* `Sink`: You require energy to function.
+* `Sink`: Being heavy means that you will sink when trying to swim.
 
-* `Water Breath`: You require energy to function.
+* `Water Breath`: Due to your physical constitution, you are able to breathe underwater.
 
 ### Tips
 
