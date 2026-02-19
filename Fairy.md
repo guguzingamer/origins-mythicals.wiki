@@ -1,4 +1,4 @@
-**IMPACT:** ●
+**IMPACT:** 🟢
 
 Partly material, partly spiritual, they represent this connection, whose full power has never been seen before. They are described as using magic, powers of nature, and flight.
 
