@@ -1,4 +1,4 @@
-**IMPACT:** ●●●
+**IMPACT:** 🔴🔴🔴
 
 `[WARNING: You can only get this race with commands!]`
 
