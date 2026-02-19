@@ -30,6 +30,6 @@ An ancient machine forged by a long-extinct civilization, destined to fulfill a 
 
 ### Tips
 
-* It is recommended to you go straight up mining, so you can get your needed resources. Also try to get a water bucket or melons, they are a good way of gettint water.
+* It is recommended to you go straight up mining, so you can get your needed resources. Also try to get a water bucket or melons, they are a good way of getting water.
 
 ***
