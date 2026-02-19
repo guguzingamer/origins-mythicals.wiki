@@ -1,20 +1,20 @@
 **IMPACT:** ●●
 
-You are the guardian of lost souls, the one who guides them. Amid the sands of time, your presence heralds the end. In this land, you confine it within your domain, destined to protect such mummies.
+You are the guardian of lost souls, the one who guide the dead through the sands of eternity. In this land, the desert bends to your will, and Husks respect your authority.
 
 ### Powers
 
 * `Hydrophobia`: You receive damage over time while in contact with water.
 
-* `Ankh Bar`: When this bar is full, you can cheat death.
+* `Ankh Power`: When this bar is full, you can cheat death. It fills up while you are in the desert.
 
-* `Judgement`: While aiming at an entity, you can judge it, having a 70% chance of giving negative effects and a 30% chance of giving 30% positive effects.
+* `Judgement`: While aiming at an entity, you can judge it. There is a 70% chance to inflict negative effects and a 30% chance to grant positive ones.
 
-* `Mummy Lord`: Husks don't dare touch you.
+* `Mummy Lord`: Husks don't dare hit you.
 
-* `Sand Domain`: You get buffed while in deserts.
+* `Sand Domain`: You are more powerful while in deserts.
 
-* `Yellow Aura`: You will glow in yellow to everyone that can see you.
+* `Yellow Aura`: You glow in yellow to everyone that can see you.
 
 * `Discomfort`: Due to extreme humiliation, you cannot use armor weaker than diamond. Exceptions are: Leather and Gold armor.
 
