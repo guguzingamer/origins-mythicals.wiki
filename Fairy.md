@@ -3,6 +3,7 @@
 Partly material, partly spiritual, they represent this connection, whose full power has never been seen before. They are described as using magic, powers of nature, and flight.
 
 ### Powers
+_Total of: 8_
 
 * `Acrobatics`: You never take fall damage, no matter from which height you fall.
 
