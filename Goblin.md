@@ -1,4 +1,4 @@
-**IMPACT:** ●●●
+**IMPACT:** 🔴🔴🔴
 
 A race of creatures similar to humans, yet still distinct. They are known for having various types and hierarchies, along with a strange admiration for gold.
 
