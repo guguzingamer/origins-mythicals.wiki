@@ -19,6 +19,6 @@ _Total of: 6_
 
 ### Tips
 
-* Always have a lot of food, because kitsune form exhausts you much more than normal.
+* This race is extremely focused on speed. And always have a lot of food, because kitsune form exhausts you much more than normal.
 
 ***
