@@ -1,4 +1,4 @@
-**IMPACT:** ●
+**IMPACT:** 🟢
 
 A being deeply connected with nature. Due to this connection, it allows them to control certain types of plants, being an absolute power in the forests.
 
