@@ -1,4 +1,4 @@
-**IMPACT:** ●●
+**IMPACT:** 🟡🟡
 
 You are the guardian of lost souls, the one who guide the dead through the sands of eternity. In this land, the desert bends to your will, and Husks respect your authority.
 
