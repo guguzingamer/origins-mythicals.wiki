@@ -1,4 +1,4 @@
-**IMPACT:** ●●●
+**IMPACT:** 🔴🔴🔴
 
 The most powerful sea beast of the oceans, which sank thousands of ships. After a humiliating defeat, this descendant inherited not only the will to protect the oceans, but also the desire to prove its worth.
 
