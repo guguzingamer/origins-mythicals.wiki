@@ -1,9 +1,9 @@
-**IMPACT:** ●●🟢🟡🔴
+**IMPACT:** 🟡🟡
 
-WIP
+A cursed being born of hunger and winter, that has control over the forest. It is capable of mastering the fear of its victims in order to satisfy its insatiable hunger.
 
 ### Powers
-_Total of: 8_
+_Total of: 9_
 
 * `Carnivore`: Your diet is restricted to meat, you can't eat vegetables.
 
