@@ -3,6 +3,7 @@
 An ancient machine forged by a long-extinct civilization, destined to fulfill a purpose that was lost ages ago. Now, you wanders the world in search of meaning.
 
 ### Powers
+_Total of: 12_
 
 * `Sturdy Skin`: Even without wearing armor, your skin provides natural protection.
 
