@@ -1,4 +1,4 @@
-**IMPACT:** ●●
+**IMPACT:** 🟡🟡
 
 The nine-tailed fox, whose illusionary power is so devastating, has the ability to take on a human form, along with its pyrotechnics. With such immense wisdom, it seeks to protect and help humanity prosper.
 
