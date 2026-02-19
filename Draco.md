@@ -3,6 +3,7 @@
 Born from the union of dragon and human, you carry draconic power within mortal flesh. You posses scales that help in hunting these destructive beasts.
 
 ### Powers
+_Total of: 8_
 
 * `Carnivore`: Your diet is restricted to meat, you can't eat vegetables.
 
