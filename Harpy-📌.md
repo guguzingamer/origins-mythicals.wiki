@@ -1,4 +1,4 @@
-**IMPACT:** ●
+**IMPACT:** 🟢
 
 `[WARNING: This Origin requires "Icarus" Mod!]`
 
