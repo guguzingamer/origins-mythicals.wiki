@@ -3,6 +3,7 @@
 A race of creatures similar to humans, yet still distinct. They are known for having various types and hierarchies, along with a strange admiration for gold.
 
 ### Powers
+_Total of: 6_
 
 * `Fragile`: You have 3 less hearts of health than a human.
 
