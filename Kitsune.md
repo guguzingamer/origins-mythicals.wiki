@@ -1,0 +1,24 @@
+**IMPACT:** ●●
+
+The nine-tailed fox, whose illusionary power is so devastating, has the ability to take on a human form, along with its pyrotechnics. With such immense wisdom, it seeks to protect and help humanity prosper.
+
+### Powers
+_Total of: 6_
+
+* `Carnivore`: Your diet is restricted to meat, you can't eat vegetables.
+
+* `Fire Immunity`: You are immune to all types of fire damage.
+
+* `Red Aura`:  You glow in red for everyone that can see you.
+
+* `Kitsune Form`: Transform into your Kitsune form. While transformed, you gain extreme speed, fall immunity, high jump and water walk, all at the cost of hunger.
+
+* `Kitsune Presence`: While in your kitsune form, you can target an entity, which will give it blindness and weakness.
+
+* `Semi Fragile`: You have 2 fewer hearts than a regular human.
+
+### Tips
+
+* Always have a lot of food, because kitsune form exhausts you much more than normal.
+
+***
