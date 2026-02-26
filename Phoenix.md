@@ -21,6 +21,10 @@ _Total of: 6_
 
 * `Flaming Strikes`: You are smaller than the avarage.
 
+* `Healing Flames`: You are smaller than the avarage.
+
+* `Incandescent Wings`: You are smaller than the avarage.
+
 ### Tips
 
 * Since you get buffed with gold, you should use it.
