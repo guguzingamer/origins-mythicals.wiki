@@ -15,7 +15,7 @@ _Total of: 10_
 
 * `Natural Rest`: You can only sleep in forests.
 
-* `Poison Ivy`: Since you spent a lot of time with plants,, you developed poison capability when on 4 hearts or less.
+* `Poison Ivy`: Since you spent a lot of time with plants, you developed poison capability when on 4 hearts or less.
 
 * `Roots`: While your enemies are on the ground, you can summon roots to immobilize them.
 
