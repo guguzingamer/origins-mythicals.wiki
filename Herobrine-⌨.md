@@ -31,7 +31,7 @@ _Total of: 13_
 
 * `Unstable (100%)`: You fill up a second life bar, but your vision may start to change.
 
-* `Last Resource`: When it fully charges, and you die, you revive with porweful effects and summoning lightnings in nearby entities. You can't fly while in this phase.
+* `Last Resource`: When it fully charges, and you die, you revive with powerful effects and summoning lightnings in nearby entities. You can't fly while in this phase.
 
 ### Tips
 
