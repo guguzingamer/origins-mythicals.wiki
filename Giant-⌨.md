@@ -6,7 +6,7 @@ An ancient race that surpass any other in terms of size. Their power is massive 
 
 ### Powers
 
-* `Ancient Vitality`: Your ancient body grants you 20 hearths of health.
+* `Ancient Vitality`: Your ancient body grants you 20 hearts of health.
 
 * `Colossal Strenght`: Your immense strength allows your to deal +10 damage, though your attacks are slow.
 
