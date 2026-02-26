@@ -9,7 +9,7 @@ _Total of: 6_
 
 * `Need For Mobility`: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
-* `Extremely Weak`: Your damaged is halfed, you mining speed is halfed, and, without a strenght potion or wihtout a good pickaxe (4+ damage), you can only mine natural stone if there are at most 3 other natural stone blocks adjacent to it.
+* `Extremely Weak`: Your damaged is halved, you mining speed is halfed, and, without a strength potion or wihtout a good pickaxe (4+ damage), you can only mine natural stone if there are at most 3 other natural stone blocks adjacent to it.
 
 * `Attracted To Gold`: Your golden tools & equipments repairs atuomatically, and scale with the amount of golden armor. Gold armor grants more speed and protection, and gold tools are slightly better.
 
