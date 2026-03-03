@@ -3,7 +3,7 @@
 The nine-tailed fox, whose illusionary power is so devastating, has the ability to take on a human form, along with its pyrotechnics. With such immense wisdom, it seeks to protect and help humanity prosper.
 
 ### Powers
-_Total of: 6_
+_Total of: 8_
 
 * `Carnivore`: Your diet is restricted to meat, you can't eat vegetables.
 
@@ -15,7 +15,11 @@ _Total of: 6_
 
 * `Kitsune Presence`: While in your kitsune form, you can target an entity, which will give it blindness and weakness.
 
+* `Magicophobia`: You take twice as much damage from magic.
+
 * `Semi Fragile`: You have 2 fewer hearts than a regular human.
+
+* `Weak`: Your mining speed is slightly slower, and without a strength potion or without a good pickaxe (4+ damage), you can only mine natural stone if there are at most 4 other natural stone blocks adjacent to it.
 
 ### Tips
 
