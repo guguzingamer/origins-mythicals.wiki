@@ -2,7 +2,7 @@
 
 `[WARNING: This Origin requires "Icarus" Mod!]`
 
-Partly material, partly spiritual, they represent this connection, whose full power has never been seen before. They are described as using magic, powers of nature, and flight.
+A fearsome creature of the skies, half human and half bird. Possessing the ability to control the element of air, they use it for both good and evil. They have a strong connection to myths.
 
 ### Powers
 _Total of: 10_
