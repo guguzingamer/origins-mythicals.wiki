@@ -15,7 +15,7 @@ _Total of: 13_
 
 * `Breaker`: You can break blocks faster than the avarage.
 
-* `Extended Lungs`: Big lungs allows you to be underwater for more time.
+* `Extended Lungs`: Big lungs allows you to breath for more time.
 
 * `Ancient Vitality`: Your ancient body grants you 30 hearts of health.
 
