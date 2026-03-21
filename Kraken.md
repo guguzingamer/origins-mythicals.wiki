@@ -23,7 +23,7 @@ _Total of: 14_
 
 * `Discomfort`: Due to extreme humiliation, you cannot use armor weaker than diamond. Exceptions are: Leather and Gold armor.
 
-* `Extended Lungs`: While you are submerged, with your bubbles bar full, you stack water breathing. This means you can survive longer out of water.
+* `Extended Lungs`: Big lungs allows you to be breath for more time.
 
 * `Tentacles`: Your flexible body negates fall damage and increases your reach.
 
