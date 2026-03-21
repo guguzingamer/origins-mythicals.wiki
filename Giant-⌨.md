@@ -15,11 +15,11 @@ _Total of: 13_
 
 * `Breaker`: You can break blocks faster than the avarage.
 
+* `Extended Lungs`: Big lungs allows you to be underwater for more time.
+
 * `Ancient Vitality`: Your ancient body grants you 30 hearts of health.
 
 * `Colossal Strenght`: Your immense strength allows your to deal 2.5 more damage, though your attacks are slow.
-
-* `Extended Lungs`: Big lungs allows you to be underwater for more time.
 
 * `Gigantic Size`: You stand 10 blocks tall.
 
